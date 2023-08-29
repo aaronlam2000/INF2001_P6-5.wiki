@@ -1,3 +1,3 @@
 Welcome to the INF2001_P6-5 wiki!
 
-Introduction of group project
+This is the WIKI Home page test test

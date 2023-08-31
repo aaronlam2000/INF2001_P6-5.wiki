@@ -1,6 +1,6 @@
-Poh Zun: Front end
-Aaron: Full Stack
-Cherlin: UI/UX
-Aloysius: Team Lead, QA
-Sandra: Back end
-Heng Joo: Tech Lead
+Poh Zun: Front end<br>
+Aaron: Full Stack<br>
+Cherlin: UI/UX<br>
+Aloysius: Team Lead, QA<br>
+Sandra: Back end<br>
+Heng Joo: Tech Lead<br>
